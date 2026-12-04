@@ -51,6 +51,8 @@ class ProjectApiTest {
                 .andExpect(jsonPath("$[?(@.slug == 'draft-experiment')]").isEmpty());
     }
 
+
+
     @Test
     void draftIsNotVisibleToVisitors() throws Exception {
         mvc.perform(get("/api/v1/projects/draft-experiment")).andExpect(status().isNotFound());
