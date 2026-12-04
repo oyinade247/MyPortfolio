@@ -1,0 +1,22 @@
+# Build output
+target/
+web/dist/
+web/node_modules/
+
+# Docs
+docs/
+
+# Secrets and local environment (never commit real values)
+.env
+.env.local
+web/.env.local
+
+# IDE
+.idea/
+*.iml
+
+# Logs, DB backups, OS files
+*.log
+backup-*.sql
+.DS_Store
+Thumbs.db

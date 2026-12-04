@@ -1,0 +1,10 @@
+.git/
+.idea/
+.mvn/wrapper/maven-wrapper.jar
+target/
+web/
+docs/
+.env
+.env.*
+docker-compose.yml
+README.md

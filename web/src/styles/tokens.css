@@ -1,0 +1,38 @@
+/* Editorial Swiss Grid / Technical Monograph. See docs/lld/12-design-system.md */
+:root,
+:root[data-theme="dark"] {
+  --canvas: #0a0a0a;
+  --line: #1f1f1f;
+  --hover: #111111;
+  --text: #f2f2f2;
+  --meta: #808080;
+  --signal: #ff3b00;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --canvas: #f4f4f0;
+  --line: #d9d9d4;
+  --hover: #eaeae5;
+  --text: #0a0a0a;
+  --meta: #5c5c57;
+  --signal: #c72c00;
+  color-scheme: light;
+}
+
+:root {
+  --radius: 0px;
+  --radius-max: 2px;
+  --font-sans: "Geist", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --gutter: 16px;
+  --max: 1440px;
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 24px; }
+}
+
+@media (min-width: 1440px) {
+  :root { --gutter: 32px; }
+}
